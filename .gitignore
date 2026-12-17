@@ -1,4 +1,7 @@
 venv/
+.venv/
 __pycache__/
 .coverage
 htmlcov/
+docs-output/
+program.prof

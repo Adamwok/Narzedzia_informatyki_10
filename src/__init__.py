@@ -43,7 +43,8 @@ Highlights
 - Ready for automatic API documentation with ``pdoc``.
 
 Authors
-------
+-------
 Łukasz Kułacz - initial implementation, testing, documentation
+Adam (Adamwok) - documentation improvements, bug fixes, GitHub Pages CI/CD
 
 """

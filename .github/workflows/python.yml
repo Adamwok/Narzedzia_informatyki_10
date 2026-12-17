@@ -17,8 +17,6 @@ jobs:
 
     - name: Install UV
       uses: astral-sh/setup-uv@v7
-      with:
-        python-version-file: ".python-version"
 
     - name: Install the project
       run: uv sync --dev
@@ -31,3 +29,14 @@ jobs:
 
     - name: Run linter (main_demo.py)
       run: uv run ruff check main_demo.py --exit-zero
+
+    - name: Generate Docs
+      run: uv run pdoc src/ -o ./docs-output
+
+    - name: Upload Artifact
+      uses: actions/upload-pages-artifact@v3
+      with:
+        path: './docs-output'
+
+    - name: Deploy to GitHub Pages
+      uses: actions/deploy-pages@v4
